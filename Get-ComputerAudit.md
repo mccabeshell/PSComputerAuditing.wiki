@@ -1,5 +1,4 @@
 Minimum supported Powershell Version from machine on which it is run: 5.0
-
 This is because it uses Powershell Classes
 
 Minimum supported target computer
